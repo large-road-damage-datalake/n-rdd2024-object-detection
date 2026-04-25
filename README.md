@@ -13,6 +13,8 @@ N-RDD2024 is a task-specific package derived from the Mendeley Data release of N
 
 This package preserves the multi-country split structure across China, Czech Republic, India, Japan, Norway, and the United States.
 
+The image inventory is inherited from RDD2022; N-RDD2024 contributes refined annotations and additional categories.
+
 ## Source Dataset
 
 - Name: N-RDD2024: Road damage and defects

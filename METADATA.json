@@ -755,8 +755,7 @@
     "homepage": "https://data.mendeley.com/datasets/27c8pwsd6v/3"
   },
   "citation": {
-    "bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}",
-    "dataset_bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}"
+    "bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}"
   },
   "tags": [
     "object-detection",
@@ -774,5 +773,14 @@
     "article_title": "Not provided",
     "journal": "Mendeley Data",
     "year": 2024
+  },
+  "source_dataset": {
+    "id": "rdd2022-object-detection",
+    "name": "RDD2022",
+    "url": "https://github.com/sekilab/RoadDamageDetector",
+    "relationship": "refined_reannotation",
+    "image_reuse": "full",
+    "shared_image_inventory": true,
+    "count_toward_geography_image_totals": false
   }
 }
