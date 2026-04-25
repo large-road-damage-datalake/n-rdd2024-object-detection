@@ -4,7 +4,7 @@
     "id": "n-rdd2024-object-detection",
     "name": "N-RDD2024",
     "short_name": "nrdd2024-od",
-    "description": "Object detection packaging of N-RDD2024, a multi-country road damage and defect dataset derived from RDD2022 with 10 labeled categories.",
+    "description": "Object detection packaging of N-RDD2024, a multi-country road damage and defect dataset derived from RDD2022 with 10 labeled categories and source annotations distributed in VOC, COCO, and YOLO formats.",
     "year": 2024
   },
   "project_context": {
@@ -202,7 +202,7 @@
   "annotation_schema": [
     {
       "type": "bounding_box",
-      "description": "PASCAL VOC XML annotations for 10 road damage and defect categories",
+      "description": "PASCAL VOC XML annotations for 10 road damage and defect categories (source release also provides COCO JSON and YOLO TXT labels)",
       "classes": [
         {
           "id": 1,
@@ -506,7 +506,7 @@
     "dataset_size": "3.56 GB",
     "dataset_size_bytes": 3827550894,
     "dataset_file_count": 43015,
-    "image_format": "voc",
+    "image_format": "VOC, COCO, YOLO",
     "class_distribution": {
       "D00": 22795,
       "D70": 3712,
@@ -682,7 +682,12 @@
         "dataset_size_bytes": 74493332,
         "dataset_file_count": 1002
       }
-    }
+    },
+    "annotation_formats": [
+      "voc",
+      "coco",
+      "yolo"
+    ]
   },
   "geographic_coverage": {
     "countries": [
@@ -726,7 +731,7 @@
     "temporal_scope": "Published 2024"
   },
   "quality_assurance": {
-    "annotation_quality": "Country-wise train/validation annotations with held-out test images",
+    "annotation_quality": "Country-wise train/validation annotations with held-out test images; source release provides aligned VOC, COCO, and YOLO annotation formats",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset record"
   },
@@ -758,6 +763,8 @@
     "road-damage",
     "road-defects",
     "voc",
+    "coco",
+    "yolo",
     "multi-country",
     "n-rdd2024"
   ],

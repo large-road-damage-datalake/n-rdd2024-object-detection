@@ -8,7 +8,8 @@ N-RDD2024 is a task-specific package derived from the Mendeley Data release of N
 - Images: 24020
 - Annotations: 55546
 - Classes: 10 (D00, D10, D20, D30, D40, D50, D60, D70, D80, D90)
-- Annotation format: PASCAL VOC XML bounding boxes
+- Annotation formats available in source: PASCAL VOC XML, COCO JSON, YOLO TXT
+- Packaged primary annotation schema: PASCAL VOC XML bounding boxes
 
 This package preserves the multi-country split structure across China, Czech Republic, India, Japan, Norway, and the United States.
 
