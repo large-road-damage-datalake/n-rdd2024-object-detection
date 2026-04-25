@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation>
+	<folder />
+	<filename>Norway_006820_jpg.rf.f834380f57fee91b3444970075055081.jpg</filename>
+	<path>Norway_006820_jpg.rf.f834380f57fee91b3444970075055081.jpg</path>
+	<source>
+		<database>roboflow.com</database>
+	</source>
+	<size>
+		<width>640</width>
+		<height>640</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>D10</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<occluded>0</occluded>
+		<bndbox>
+			<xmin>1</xmin>
+			<xmax>193</xmax>
+			<ymin>579</ymin>
+			<ymax>639</ymax>
+		</bndbox>
+	</object>
+</annotation>

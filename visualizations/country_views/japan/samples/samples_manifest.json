@@ -1,0 +1,251 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c6_D00-D10-D50.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_011513_jpg.rf.00e7c474bc907b287b3624832c11ccd7.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D50",
+        "D60",
+        "D70",
+        "D80"
+      ],
+      "num_classes": 6,
+      "objects": 11,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c6_D00-D10-D50_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c2_D10-D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_000381_jpg.rf.24addcd573b794ca9195970102457152.jpg",
+      "classes": [
+        "D10",
+        "D20"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c2_D10-D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c1_D50.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_007385_jpg.rf.25dbd3212b52cd0a4345826386451334.jpg",
+      "classes": [
+        "D50"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c1_D50_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c2_D00-D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/valid\\Japan_008096_jpg.rf.4f76d7690cd40078c422896111483441.jpg",
+      "classes": [
+        "D00",
+        "D60"
+      ],
+      "num_classes": 2,
+      "objects": 5,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c2_D00-D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c3_D00-D20-D80.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_010979_jpg.rf.e68f228ec6797126bd94214351208882.jpg",
+      "classes": [
+        "D00",
+        "D20",
+        "D80"
+      ],
+      "num_classes": 3,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c3_D00-D20-D80_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c2_D10-D70.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/valid\\Japan_009518_jpg.rf.1de54e8c7c8ed38b3b26998466219214.jpg",
+      "classes": [
+        "D10",
+        "D70"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c2_D10-D70_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c3_D00-D10-D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_006997_jpg.rf.d66a0994ad57b490ca10021832586415.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D20"
+      ],
+      "num_classes": 3,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c3_D00-D10-D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c2_D10-D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/valid\\Japan_010942_jpg.rf.b5419bf96f47f74a3d89458044386324.jpg",
+      "classes": [
+        "D10",
+        "D60"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c2_D10-D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c2_D60-D80.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_006535_jpg.rf.710d4b4371852d5a91c4472186026221.jpg",
+      "classes": [
+        "D60",
+        "D80"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c2_D60-D80_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c2_D20-D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_010019_jpg.rf.1178637160baa7060cf7539485398800.jpg",
+      "classes": [
+        "D20",
+        "D60"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c2_D20-D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}

@@ -1,0 +1,771 @@
+{
+  "schema_version": "1.0",
+  "basic_info": {
+    "id": "n-rdd2024-object-detection",
+    "name": "N-RDD2024",
+    "short_name": "nrdd2024-od",
+    "description": "Object detection packaging of N-RDD2024, a multi-country road damage and defect dataset derived from RDD2022 with 10 labeled categories.",
+    "year": 2024
+  },
+  "project_context": {
+    "task": "object_detection",
+    "tasks": [
+      "object_detection"
+    ],
+    "damage_types": [
+      "crack",
+      "pothole",
+      "surface_distress"
+    ],
+    "task_classification": {
+      "primary_task": "object_detection"
+    },
+    "label_taxonomy_version": "road_damage_v2"
+  },
+  "imaging_setup": {
+    "camera": "Vehicle-mounted and motorcycle-mounted RGB cameras",
+    "camera_viewpoint": [
+      "wide-view",
+      "top-down"
+    ],
+    "resolution": "Country-dependent source resolutions",
+    "lighting_conditions": "Real-world outdoor road scenes across multiple countries",
+    "capture_height_mm": "Not reported",
+    "geotagged": true,
+    "resolution_details": [
+      {
+        "resolution": "512x512",
+        "count": 500
+      },
+      {
+        "resolution": "540x540",
+        "count": 3
+      },
+      {
+        "resolution": "600x600",
+        "count": 1162
+      },
+      {
+        "resolution": "640x640",
+        "count": 19997
+      },
+      {
+        "resolution": "720x720",
+        "count": 309
+      },
+      {
+        "resolution": "1024x1024",
+        "count": 7
+      },
+      {
+        "resolution": "1080x1080",
+        "count": 2
+      },
+      {
+        "resolution": "3643x2041",
+        "count": 759
+      },
+      {
+        "resolution": "3650x2044",
+        "count": 223
+      },
+      {
+        "resolution": "4040x2035",
+        "count": 1058
+      }
+    ],
+    "resolution_by_country": [
+      {
+        "name": "China",
+        "resolutions": [
+          "512x512",
+          "640x640"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "512x512",
+            "count": 500
+          },
+          {
+            "resolution": "640x640",
+            "count": 1977
+          }
+        ]
+      },
+      {
+        "name": "Czech Republic",
+        "resolutions": [
+          "600x600",
+          "640x640"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "600x600",
+            "count": 709
+          },
+          {
+            "resolution": "640x640",
+            "count": 992
+          }
+        ]
+      },
+      {
+        "name": "India",
+        "resolutions": [
+          "640x640",
+          "720x720"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "640x640",
+            "count": 1221
+          },
+          {
+            "resolution": "720x720",
+            "count": 309
+          }
+        ]
+      },
+      {
+        "name": "Japan",
+        "resolutions": [
+          "540x540",
+          "600x600",
+          "640x640",
+          "1024x1024",
+          "1080x1080"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "540x540",
+            "count": 3
+          },
+          {
+            "resolution": "600x600",
+            "count": 453
+          },
+          {
+            "resolution": "640x640",
+            "count": 7198
+          },
+          {
+            "resolution": "1024x1024",
+            "count": 7
+          },
+          {
+            "resolution": "1080x1080",
+            "count": 2
+          }
+        ]
+      },
+      {
+        "name": "Norway",
+        "resolutions": [
+          "640x640",
+          "3643x2041",
+          "3650x2044",
+          "4040x2035"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "640x640",
+            "count": 2803
+          },
+          {
+            "resolution": "3643x2041",
+            "count": 759
+          },
+          {
+            "resolution": "3650x2044",
+            "count": 223
+          },
+          {
+            "resolution": "4040x2035",
+            "count": 1058
+          }
+        ]
+      },
+      {
+        "name": "United States",
+        "resolutions": [
+          "640x640"
+        ],
+        "resolution_details": [
+          {
+            "resolution": "640x640",
+            "count": 5806
+          }
+        ]
+      }
+    ]
+  },
+  "annotation_schema": [
+    {
+      "type": "bounding_box",
+      "description": "PASCAL VOC XML annotations for 10 road damage and defect categories",
+      "classes": [
+        {
+          "id": 1,
+          "name": "D00",
+          "description": "Longitudinal cracks",
+          "color": "#D84315",
+          "canonical_name": "crack.longitudinal",
+          "instances": 22795
+        },
+        {
+          "id": 2,
+          "name": "D10",
+          "description": "Transverse cracks",
+          "color": "#F4511E",
+          "canonical_name": "crack.transverse",
+          "instances": 10107
+        },
+        {
+          "id": 3,
+          "name": "D20",
+          "description": "Alligator cracks",
+          "color": "#3949AB",
+          "canonical_name": "crack.alligator",
+          "instances": 7820
+        },
+        {
+          "id": 4,
+          "name": "D30",
+          "description": "Repaired cracks",
+          "color": "#8E24AA",
+          "canonical_name": "repair.general",
+          "instances": 417
+        },
+        {
+          "id": 5,
+          "name": "D40",
+          "description": "Potholes",
+          "color": "#5E35B1",
+          "canonical_name": "pothole",
+          "instances": 3883
+        },
+        {
+          "id": 6,
+          "name": "D50",
+          "description": "Pedestrian crossing blurs",
+          "color": "#00897B",
+          "canonical_name": "context.road_marking",
+          "instances": 870
+        },
+        {
+          "id": 7,
+          "name": "D60",
+          "description": "Lane line blurs",
+          "color": "#43A047",
+          "canonical_name": "context.road_marking",
+          "instances": 4993
+        },
+        {
+          "id": 8,
+          "name": "D70",
+          "description": "Manhole covers",
+          "color": "#546E7A",
+          "canonical_name": "context.street_inventory",
+          "instances": 3712
+        },
+        {
+          "id": 9,
+          "name": "D80",
+          "description": "Patchy road sections",
+          "color": "#FB8C00",
+          "canonical_name": "patch.applied",
+          "instances": 905
+        },
+        {
+          "id": 10,
+          "name": "D90",
+          "description": "Rutting",
+          "color": "#6D4C41",
+          "canonical_name": "surface.rutting",
+          "instances": 44
+        }
+      ]
+    }
+  ],
+  "class_taxonomy": {
+    "version": "road_damage_v2",
+    "classes": [
+      {
+        "canonical_name": "crack.longitudinal",
+        "display_name": "Longitudinal Crack",
+        "damage_family": "crack",
+        "damage_subtype": "longitudinal",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Longitudinal Crack",
+          "D00"
+        ],
+        "source_labels": [
+          "D00"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "crack.transverse",
+        "display_name": "Transverse Crack",
+        "damage_family": "crack",
+        "damage_subtype": "transverse",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Transverse Crack",
+          "D10"
+        ],
+        "source_labels": [
+          "D10"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "crack.alligator",
+        "display_name": "Alligator Crack",
+        "damage_family": "crack",
+        "damage_subtype": "alligator",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Alligator Crack",
+          "D20"
+        ],
+        "source_labels": [
+          "D20"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "repair.general",
+        "display_name": "Repair",
+        "damage_family": "patch_repair",
+        "damage_subtype": "generic",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
+        "status": "stable",
+        "is_damage_target": false,
+        "aliases": [
+          "Repair",
+          "D30"
+        ],
+        "source_labels": [
+          "D30"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "pothole",
+        "display_name": "Pothole",
+        "damage_family": "pothole",
+        "damage_subtype": "generic",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "stable",
+        "is_damage_target": true,
+        "aliases": [
+          "Pothole",
+          "D40"
+        ],
+        "source_labels": [
+          "D40"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "context.road_marking",
+        "display_name": "Road Marking",
+        "damage_family": "context_non_damage",
+        "damage_subtype": "road_marking",
+        "role": "context",
+        "semantic_role": "non_road_context",
+        "training_role": "context",
+        "status": "dataset_specific",
+        "is_damage_target": false,
+        "aliases": [
+          "Road Marking",
+          "D50",
+          "D60"
+        ],
+        "source_labels": [
+          "D50",
+          "D60"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "context.street_inventory",
+        "display_name": "Manhole Cover",
+        "damage_family": "context_non_damage",
+        "damage_subtype": "street_inventory",
+        "role": "context",
+        "semantic_role": "non_road_context",
+        "training_role": "context",
+        "status": "dataset_specific",
+        "is_damage_target": false,
+        "aliases": [
+          "Manhole Cover",
+          "D70"
+        ],
+        "source_labels": [
+          "D70"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "patch.applied",
+        "display_name": "Applied Patch",
+        "damage_family": "patch_repair",
+        "damage_subtype": "applied",
+        "role": "repair",
+        "semantic_role": "repair",
+        "training_role": "context",
+        "status": "stable",
+        "is_damage_target": false,
+        "aliases": [
+          "Applied Patch",
+          "D80"
+        ],
+        "source_labels": [
+          "D80"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      },
+      {
+        "canonical_name": "surface.rutting",
+        "display_name": "Rutting",
+        "damage_family": "surface_distress",
+        "damage_subtype": "rutting",
+        "role": "damage_target",
+        "semantic_role": "damage",
+        "training_role": "target",
+        "status": "dataset_specific",
+        "is_damage_target": true,
+        "aliases": [
+          "Rutting",
+          "D90"
+        ],
+        "source_labels": [
+          "D90"
+        ],
+        "taxonomy_source": "codebook",
+        "taxonomy_unresolved": false,
+        "mapping_type": "codebook-based",
+        "mapping_confidence": "high"
+      }
+    ],
+    "damage_types": [
+      "crack",
+      "pothole",
+      "surface_distress"
+    ],
+    "unresolved_labels": []
+  },
+  "statistics": {
+    "n_images": 24020,
+    "n_annotations": 55546,
+    "n_images_with_annotations": 18995,
+    "average_annotations_per_image": 2.3124895920066613,
+    "dataset_size": "3.56 GB",
+    "dataset_size_bytes": 3827550894,
+    "dataset_file_count": 43015,
+    "image_format": "voc",
+    "class_distribution": {
+      "D00": 22795,
+      "D70": 3712,
+      "D40": 3883,
+      "D80": 905,
+      "D10": 10107,
+      "D20": 7820,
+      "D60": 4993,
+      "D50": 870,
+      "D30": 417,
+      "D90": 44
+    },
+    "split": {
+      "china_train": {
+        "n_images": 1581,
+        "percentage": 0.07,
+        "n_images_with_annotations": 1581,
+        "annotation_coverage": 1.0,
+        "dataset_size": "148.90 MB",
+        "dataset_size_bytes": 156135322,
+        "dataset_file_count": 3162
+      },
+      "china_valid": {
+        "n_images": 396,
+        "percentage": 0.02,
+        "n_images_with_annotations": 396,
+        "annotation_coverage": 1.0,
+        "dataset_size": "37.17 MB",
+        "dataset_size_bytes": 38976234,
+        "dataset_file_count": 792
+      },
+      "china_test": {
+        "n_images": 500,
+        "percentage": 0.02,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "37.15 MB",
+        "dataset_size_bytes": 38953343,
+        "dataset_file_count": 500
+      },
+      "czech_train": {
+        "n_images": 793,
+        "percentage": 0.03,
+        "n_images_with_annotations": 793,
+        "annotation_coverage": 1.0,
+        "dataset_size": "54.19 MB",
+        "dataset_size_bytes": 56819169,
+        "dataset_file_count": 1586
+      },
+      "czech_valid": {
+        "n_images": 199,
+        "percentage": 0.01,
+        "n_images_with_annotations": 199,
+        "annotation_coverage": 1.0,
+        "dataset_size": "13.71 MB",
+        "dataset_size_bytes": 14379847,
+        "dataset_file_count": 398
+      },
+      "czech_test": {
+        "n_images": 709,
+        "percentage": 0.03,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "48.91 MB",
+        "dataset_size_bytes": 51289399,
+        "dataset_file_count": 709
+      },
+      "india_train": {
+        "n_images": 976,
+        "percentage": 0.04,
+        "n_images_with_annotations": 976,
+        "annotation_coverage": 1.0,
+        "dataset_size": "38.72 MB",
+        "dataset_size_bytes": 40596392,
+        "dataset_file_count": 1952
+      },
+      "india_valid": {
+        "n_images": 245,
+        "percentage": 0.01,
+        "n_images_with_annotations": 245,
+        "annotation_coverage": 1.0,
+        "dataset_size": "9.69 MB",
+        "dataset_size_bytes": 10155608,
+        "dataset_file_count": 490
+      },
+      "india_test": {
+        "n_images": 309,
+        "percentage": 0.01,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "19.58 MB",
+        "dataset_size_bytes": 20527868,
+        "dataset_file_count": 309
+      },
+      "japan_train": {
+        "n_images": 5856,
+        "percentage": 0.24,
+        "n_images_with_annotations": 5856,
+        "annotation_coverage": 1.0,
+        "dataset_size": "432.28 MB",
+        "dataset_size_bytes": 453277597,
+        "dataset_file_count": 11712
+      },
+      "japan_valid": {
+        "n_images": 1342,
+        "percentage": 0.06,
+        "n_images_with_annotations": 1342,
+        "annotation_coverage": 1.0,
+        "dataset_size": "98.47 MB",
+        "dataset_size_bytes": 103251298,
+        "dataset_file_count": 2684
+      },
+      "japan_test": {
+        "n_images": 465,
+        "percentage": 0.02,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "37.70 MB",
+        "dataset_size_bytes": 39526933,
+        "dataset_file_count": 465
+      },
+      "norway_train": {
+        "n_images": 2242,
+        "percentage": 0.09,
+        "n_images_with_annotations": 2242,
+        "annotation_coverage": 1.0,
+        "dataset_size": "121.40 MB",
+        "dataset_size_bytes": 127297191,
+        "dataset_file_count": 4484
+      },
+      "norway_valid": {
+        "n_images": 561,
+        "percentage": 0.02,
+        "n_images_with_annotations": 561,
+        "annotation_coverage": 1.0,
+        "dataset_size": "30.18 MB",
+        "dataset_size_bytes": 31647941,
+        "dataset_file_count": 1122
+      },
+      "norway_test": {
+        "n_images": 2040,
+        "percentage": 0.08,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "2.06 GB",
+        "dataset_size_bytes": 2207384233,
+        "dataset_file_count": 2040
+      },
+      "united_states_train": {
+        "n_images": 3843,
+        "percentage": 0.16,
+        "n_images_with_annotations": 3843,
+        "annotation_coverage": 1.0,
+        "dataset_size": "277.08 MB",
+        "dataset_size_bytes": 290534886,
+        "dataset_file_count": 7686
+      },
+      "united_states_valid": {
+        "n_images": 961,
+        "percentage": 0.04,
+        "n_images_with_annotations": 961,
+        "annotation_coverage": 1.0,
+        "dataset_size": "68.95 MB",
+        "dataset_size_bytes": 72304301,
+        "dataset_file_count": 1922
+      },
+      "united_states_test": {
+        "n_images": 1002,
+        "percentage": 0.04,
+        "n_images_with_annotations": 0,
+        "annotation_coverage": 0.0,
+        "dataset_size": "71.04 MB",
+        "dataset_size_bytes": 74493332,
+        "dataset_file_count": 1002
+      }
+    }
+  },
+  "geographic_coverage": {
+    "countries": [
+      {
+        "name": "China",
+        "image_count": 2477,
+        "annotated_image_count": 1977,
+        "annotation_coverage": 0.7981
+      },
+      {
+        "name": "Czech Republic",
+        "image_count": 1701,
+        "annotated_image_count": 992,
+        "annotation_coverage": 0.5832
+      },
+      {
+        "name": "India",
+        "image_count": 1530,
+        "annotated_image_count": 1221,
+        "annotation_coverage": 0.798
+      },
+      {
+        "name": "Japan",
+        "image_count": 7663,
+        "annotated_image_count": 7198,
+        "annotation_coverage": 0.9393
+      },
+      {
+        "name": "Norway",
+        "image_count": 4843,
+        "annotated_image_count": 2803,
+        "annotation_coverage": 0.5788
+      },
+      {
+        "name": "United States",
+        "image_count": 5806,
+        "annotated_image_count": 4804,
+        "annotation_coverage": 0.8274
+      }
+    ],
+    "temporal_scope": "Published 2024"
+  },
+  "quality_assurance": {
+    "annotation_quality": "Country-wise train/validation annotations with held-out test images",
+    "inter_annotator_agreement": "Not reported",
+    "review_status": "Published dataset record"
+  },
+  "authors": [
+    {
+      "name": "\u00d6mer KAYA",
+      "affiliation": "Erzurum Teknik Universitesi",
+      "role": "Dataset Creator"
+    },
+    {
+      "name": "Muhammed Yasin \u00c7odur",
+      "affiliation": "Erzurum Teknik Universitesi",
+      "role": "Dataset Creator"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "links": {
+    "github": "https://github.com/large-road-damage-datalake/n-rdd2024-object-detection",
+    "download": "https://data.mendeley.com/datasets/27c8pwsd6v/3",
+    "doi": "https://doi.org/10.17632/27c8pwsd6v.3",
+    "homepage": "https://data.mendeley.com/datasets/27c8pwsd6v/3"
+  },
+  "citation": {
+    "bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}",
+    "dataset_bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}"
+  },
+  "tags": [
+    "object-detection",
+    "road-damage",
+    "road-defects",
+    "voc",
+    "multi-country",
+    "n-rdd2024"
+  ],
+  "source_publication": {
+    "dataset_doi": "10.17632/27c8pwsd6v.3",
+    "article_doi": "Not provided",
+    "article_title": "Not provided",
+    "journal": "Mendeley Data",
+    "year": 2024
+  }
+}

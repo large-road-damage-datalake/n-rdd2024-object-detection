@@ -1,0 +1,46 @@
+{
+  "generated": true,
+  "dir": "visualizations/spatial_heatmaps",
+  "classes": [
+    {
+      "class": "D00",
+      "file": "visualizations/spatial_heatmaps/D00.png"
+    },
+    {
+      "class": "D10",
+      "file": "visualizations/spatial_heatmaps/D10.png"
+    },
+    {
+      "class": "D20",
+      "file": "visualizations/spatial_heatmaps/D20.png"
+    },
+    {
+      "class": "D60",
+      "file": "visualizations/spatial_heatmaps/D60.png"
+    },
+    {
+      "class": "D40",
+      "file": "visualizations/spatial_heatmaps/D40.png"
+    },
+    {
+      "class": "D70",
+      "file": "visualizations/spatial_heatmaps/D70.png"
+    },
+    {
+      "class": "D80",
+      "file": "visualizations/spatial_heatmaps/D80.png"
+    },
+    {
+      "class": "D50",
+      "file": "visualizations/spatial_heatmaps/D50.png"
+    },
+    {
+      "class": "D30",
+      "file": "visualizations/spatial_heatmaps/D30.png"
+    },
+    {
+      "class": "D90",
+      "file": "visualizations/spatial_heatmaps/D90.png"
+    }
+  ]
+}

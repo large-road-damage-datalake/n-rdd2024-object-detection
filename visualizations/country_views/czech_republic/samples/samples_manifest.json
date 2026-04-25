@@ -1,0 +1,251 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c5_D00-D10-D40.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_002024_jpg.rf.12ef263fbbe8b06fcf40dd43024030bf.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D40",
+        "D50",
+        "D70"
+      ],
+      "num_classes": 5,
+      "objects": 6,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c5_D00-D10-D40_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c4_D00-D10-D70.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001355_jpg.rf.160cb7922b684d54d357121052334050.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D70",
+        "D80"
+      ],
+      "num_classes": 4,
+      "objects": 7,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c4_D00-D10-D70_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c3_D00-D60-D70.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_003462_jpg.rf.86084fca4a013b70c91cc8136939f2f0.jpg",
+      "classes": [
+        "D00",
+        "D60",
+        "D70"
+      ],
+      "num_classes": 3,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c3_D00-D60-D70_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c3_D00-D30-D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_002852_jpg.rf.0924d33208af1416f603123169678796.jpg",
+      "classes": [
+        "D00",
+        "D30",
+        "D60"
+      ],
+      "num_classes": 3,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c3_D00-D30-D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_003260_jpg.rf.ad1395552f7daa501c79151382187408.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c3_D00-D40-D70.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001386_jpg.rf.181ee1abf11c7b3a6f53367190421777.jpg",
+      "classes": [
+        "D00",
+        "D40",
+        "D70"
+      ],
+      "num_classes": 3,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c3_D00-D40-D70_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_001779_jpg.rf.664f604045f109be57e7502394319892.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_002815_jpg.rf.4e51dd0babf71b32abb2009295244460.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001853_jpg.rf.c89203422995a9728cfe183240888527.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c2_D00-D50.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_002014_jpg.rf.8941d14351cdbeef88fcf88850757479.jpg",
+      "classes": [
+        "D00",
+        "D50"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c2_D00-D50_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}

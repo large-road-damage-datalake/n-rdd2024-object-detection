@@ -1,0 +1,247 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c6_D00-D10-D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_004097_jpg.rf.a3e00dd653781117fdcbb0944f33e8a8.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D20",
+        "D40",
+        "D70",
+        "D80"
+      ],
+      "num_classes": 6,
+      "objects": 9,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c6_D00-D10-D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_004768_jpg.rf.200b77045978de886685124342128628.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_001076_jpg.rf.8748f23de225851e8946867072165348.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c3_D00-D10-D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/valid\\United_States_001472_jpg.rf.59c36e6c2ec8b7a9b813223889815232.jpg",
+      "classes": [
+        "D00",
+        "D10",
+        "D20"
+      ],
+      "num_classes": 3,
+      "objects": 6,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c3_D00-D10-D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_004093_jpg.rf.2c1010d29ac62f26cd59779714633661.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/valid\\United_States_000567_jpg.rf.09358c272f5cad56da32195843465459.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_000419_jpg.rf.44d550e8d127230393d9296690543043.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 5,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_003440_jpg.rf.2e3e2bf09a252784fe04023496717860.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_003101_jpg.rf.134d8620a8e4094827d1796634609521.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 4,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c1_D00.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_003179_jpg.rf.874289115d7dc606ef33047758724686.jpg",
+      "classes": [
+        "D00"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c1_D00_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}

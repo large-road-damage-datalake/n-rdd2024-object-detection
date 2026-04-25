@@ -1,0 +1,243 @@
+{
+  "samples": [
+    {
+      "file": "sample_01_c4_D00-D20-D40.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_004398_jpg.rf.a154716a4911169d2f7cb5767cef3394.jpg",
+      "classes": [
+        "D00",
+        "D20",
+        "D40",
+        "D60"
+      ],
+      "num_classes": 4,
+      "objects": 9,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_01_c4_D00-D20-D40_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_02_c2_D00-D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_007058_jpg.rf.929ba89323a3e2323509577886033947.jpg",
+      "classes": [
+        "D00",
+        "D20"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_02_c2_D00-D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_03_c1_D40.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_004461_jpg.rf.e6a56f207fccc9002fb4445611699442.jpg",
+      "classes": [
+        "D40"
+      ],
+      "num_classes": 1,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_03_c1_D40_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_04_c1_D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_002071_jpg.rf.bf39d5ca92d6d326151a312810067859.jpg",
+      "classes": [
+        "D60"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_04_c1_D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_05_c1_D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_008056_jpg.rf.ec19cf2e66d3744a58eeb98770520096.jpg",
+      "classes": [
+        "D60"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_05_c1_D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_06_c1_D20.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_004102_jpg.rf.9d4c7ad64a1c94f7cc33c50466793106.jpg",
+      "classes": [
+        "D20"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_06_c1_D20_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_07_c1_D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_002619_jpg.rf.269ecda805bfed29c68cc18993225800.jpg",
+      "classes": [
+        "D60"
+      ],
+      "num_classes": 1,
+      "objects": 1,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_07_c1_D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_08_c2_D00-D40.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_003152_jpg.rf.40b8ad80ca7289595f5bc68365391278.jpg",
+      "classes": [
+        "D00",
+        "D40"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_08_c2_D00-D40_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_09_c2_D00-D60.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_004917_jpg.rf.d84193b2aaa3643c5bcb6f9136653372.jpg",
+      "classes": [
+        "D00",
+        "D60"
+      ],
+      "num_classes": 2,
+      "objects": 2,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_09_c2_D00-D60_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    },
+    {
+      "file": "sample_10_c2_D00-D10.jpg",
+      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/train\\India_000145_jpg.rf.fd5388958c8098c4c4610c3912854333.jpg",
+      "classes": [
+        "D00",
+        "D10"
+      ],
+      "num_classes": 2,
+      "objects": 3,
+      "image_size": {
+        "width": 640,
+        "height": 640
+      },
+      "resized_from": {
+        "width": 640,
+        "height": 640
+      },
+      "annotation_mode": "bbox",
+      "annotation_format": "voc",
+      "annotated_file": null,
+      "annotation_file": "annotations/sample_10_c2_D00-D10_annotation.xml",
+      "class_map": {},
+      "slider_ready": true
+    }
+  ],
+  "count": 10,
+  "slider_pairs": 10
+}

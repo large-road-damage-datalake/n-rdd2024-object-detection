@@ -1,0 +1,216 @@
+{
+  "total_images": 24020,
+  "total_annotations": 55546,
+  "total_classes": 10,
+  "splits_breakdown": {
+    "china_train": {
+      "images": 1581,
+      "annotations": 4268,
+      "classes": {
+        "D00": 2142,
+        "D70": 139,
+        "D40": 193,
+        "D80": 213,
+        "D10": 892,
+        "D20": 514,
+        "D60": 157,
+        "D50": 18
+      }
+    },
+    "china_valid": {
+      "images": 396,
+      "annotations": 1090,
+      "classes": {
+        "D80": 64,
+        "D20": 130,
+        "D00": 570,
+        "D40": 42,
+        "D10": 218,
+        "D60": 26,
+        "D70": 32,
+        "D50": 8
+      }
+    },
+    "china_test": {
+      "images": 500,
+      "annotations": 0,
+      "classes": {}
+    },
+    "czech_train": {
+      "images": 793,
+      "annotations": 1548,
+      "classes": {
+        "D00": 734,
+        "D70": 89,
+        "D10": 318,
+        "D30": 27,
+        "D40": 130,
+        "D20": 125,
+        "D60": 47,
+        "D80": 35,
+        "D90": 2,
+        "D50": 41
+      }
+    },
+    "czech_valid": {
+      "images": 199,
+      "annotations": 407,
+      "classes": {
+        "D40": 37,
+        "D10": 80,
+        "D20": 34,
+        "D00": 191,
+        "D50": 11,
+        "D60": 16,
+        "D80": 8,
+        "D70": 19,
+        "D30": 11
+      }
+    },
+    "czech_test": {
+      "images": 709,
+      "annotations": 0,
+      "classes": {}
+    },
+    "india_train": {
+      "images": 976,
+      "annotations": 2244,
+      "classes": {
+        "D00": 415,
+        "D40": 791,
+        "D20": 559,
+        "D60": 416,
+        "D50": 24,
+        "D10": 27,
+        "D70": 9,
+        "D80": 3
+      }
+    },
+    "india_valid": {
+      "images": 245,
+      "annotations": 556,
+      "classes": {
+        "D20": 134,
+        "D60": 96,
+        "D40": 203,
+        "D00": 104,
+        "D70": 5,
+        "D10": 8,
+        "D50": 6
+      }
+    },
+    "india_test": {
+      "images": 309,
+      "annotations": 0,
+      "classes": {}
+    },
+    "japan_train": {
+      "images": 5856,
+      "annotations": 16669,
+      "classes": {
+        "D50": 562,
+        "D70": 2466,
+        "D20": 4020,
+        "D00": 2577,
+        "D60": 2106,
+        "D40": 1550,
+        "D10": 2799,
+        "D30": 273,
+        "D80": 307,
+        "D90": 9
+      }
+    },
+    "japan_valid": {
+      "images": 1342,
+      "annotations": 3926,
+      "classes": {
+        "D20": 915,
+        "D40": 322,
+        "D10": 618,
+        "D00": 639,
+        "D60": 551,
+        "D80": 85,
+        "D50": 115,
+        "D70": 585,
+        "D30": 94,
+        "D90": 2
+      }
+    },
+    "japan_test": {
+      "images": 465,
+      "annotations": 0,
+      "classes": {}
+    },
+    "norway_train": {
+      "images": 2242,
+      "annotations": 10032,
+      "classes": {
+        "D00": 6771,
+        "D20": 421,
+        "D60": 986,
+        "D90": 26,
+        "D40": 370,
+        "D80": 64,
+        "D10": 1359,
+        "D50": 20,
+        "D70": 15
+      }
+    },
+    "norway_valid": {
+      "images": 561,
+      "annotations": 2599,
+      "classes": {
+        "D00": 1744,
+        "D10": 368,
+        "D60": 270,
+        "D40": 94,
+        "D20": 95,
+        "D50": 6,
+        "D80": 21,
+        "D70": 1
+      }
+    },
+    "norway_test": {
+      "images": 2040,
+      "annotations": 0,
+      "classes": {}
+    },
+    "united_states_train": {
+      "images": 3843,
+      "annotations": 9773,
+      "classes": {
+        "D00": 5524,
+        "D10": 2721,
+        "D30": 11,
+        "D70": 295,
+        "D20": 715,
+        "D40": 121,
+        "D60": 254,
+        "D80": 82,
+        "D50": 46,
+        "D90": 4
+      }
+    },
+    "united_states_valid": {
+      "images": 961,
+      "annotations": 2434,
+      "classes": {
+        "D10": 699,
+        "D00": 1384,
+        "D70": 57,
+        "D20": 158,
+        "D50": 13,
+        "D60": 68,
+        "D80": 23,
+        "D40": 30,
+        "D90": 1,
+        "D30": 1
+      }
+    },
+    "united_states_test": {
+      "images": 1002,
+      "annotations": 0,
+      "classes": {}
+    }
+  }
+}
