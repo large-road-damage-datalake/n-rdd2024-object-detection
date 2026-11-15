@@ -18,8 +18,8 @@ The image inventory is inherited from RDD2022; N-RDD2024 contributes refined ann
 ## Source Dataset
 
 - Name: N-RDD2024: Road damage and defects
-- Dataset DOI: 10.17632/27c8pwsd6v.3
-- Dataset URL: https://data.mendeley.com/datasets/27c8pwsd6v/3
+- Dataset DOI: 10.17632/27c8pwsd6v.5
+- Dataset URL: https://data.mendeley.com/datasets/27c8pwsd6v/5
 - License: CC BY 4.0
 
 ## Authors
@@ -34,7 +34,7 @@ The source dataset record indicates CC BY 4.0.
 ## Repository Links
 
 - Package repo: https://github.com/large-road-damage-datalake/n-rdd2024-object-detection
-- Source dataset: https://data.mendeley.com/datasets/27c8pwsd6v/3
+- Source dataset: https://data.mendeley.com/datasets/27c8pwsd6v/5
 
 ## Package Contents
 

@@ -2,10 +2,68 @@
   "total_images": 24020,
   "total_annotations": 55546,
   "total_classes": 10,
+  "annotated_images": 18995,
+  "annotation_coverage": 0.7907993338884263,
+  "image_resolution_histogram": {
+    "512x512": 500,
+    "540x540": 3,
+    "600x600": 1162,
+    "640x640": 19997,
+    "720x720": 309,
+    "1024x1024": 7,
+    "1080x1080": 2,
+    "3643x2041": 759,
+    "3650x2044": 223,
+    "4040x2035": 1058
+  },
+  "resolution_details": [
+    {
+      "resolution": "512x512",
+      "count": 500
+    },
+    {
+      "resolution": "540x540",
+      "count": 3
+    },
+    {
+      "resolution": "600x600",
+      "count": 1162
+    },
+    {
+      "resolution": "640x640",
+      "count": 19997
+    },
+    {
+      "resolution": "720x720",
+      "count": 309
+    },
+    {
+      "resolution": "1024x1024",
+      "count": 7
+    },
+    {
+      "resolution": "1080x1080",
+      "count": 2
+    },
+    {
+      "resolution": "3643x2041",
+      "count": 759
+    },
+    {
+      "resolution": "3650x2044",
+      "count": 223
+    },
+    {
+      "resolution": "4040x2035",
+      "count": 1058
+    }
+  ],
   "splits_breakdown": {
     "china_train": {
       "images": 1581,
       "annotations": 4268,
+      "annotated_images": 1581,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 2142,
         "D70": 139,
@@ -15,11 +73,16 @@
         "D20": 514,
         "D60": 157,
         "D50": 18
+      },
+      "image_resolution_histogram": {
+        "640x640": 1581
       }
     },
     "china_valid": {
       "images": 396,
       "annotations": 1090,
+      "annotated_images": 396,
+      "annotation_coverage": 1.0,
       "classes": {
         "D80": 64,
         "D20": 130,
@@ -29,16 +92,26 @@
         "D60": 26,
         "D70": 32,
         "D50": 8
+      },
+      "image_resolution_histogram": {
+        "640x640": 396
       }
     },
     "china_test": {
       "images": 500,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "512x512": 500
+      }
     },
     "czech_train": {
       "images": 793,
       "annotations": 1548,
+      "annotated_images": 793,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 734,
         "D70": 89,
@@ -50,11 +123,16 @@
         "D80": 35,
         "D90": 2,
         "D50": 41
+      },
+      "image_resolution_histogram": {
+        "640x640": 793
       }
     },
     "czech_valid": {
       "images": 199,
       "annotations": 407,
+      "annotated_images": 199,
+      "annotation_coverage": 1.0,
       "classes": {
         "D40": 37,
         "D10": 80,
@@ -65,16 +143,26 @@
         "D80": 8,
         "D70": 19,
         "D30": 11
+      },
+      "image_resolution_histogram": {
+        "640x640": 199
       }
     },
     "czech_test": {
       "images": 709,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "600x600": 709
+      }
     },
     "india_train": {
       "images": 976,
       "annotations": 2244,
+      "annotated_images": 976,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 415,
         "D40": 791,
@@ -84,11 +172,16 @@
         "D10": 27,
         "D70": 9,
         "D80": 3
+      },
+      "image_resolution_histogram": {
+        "640x640": 976
       }
     },
     "india_valid": {
       "images": 245,
       "annotations": 556,
+      "annotated_images": 245,
+      "annotation_coverage": 1.0,
       "classes": {
         "D20": 134,
         "D60": 96,
@@ -97,16 +190,26 @@
         "D70": 5,
         "D10": 8,
         "D50": 6
+      },
+      "image_resolution_histogram": {
+        "640x640": 245
       }
     },
     "india_test": {
       "images": 309,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "720x720": 309
+      }
     },
     "japan_train": {
       "images": 5856,
       "annotations": 16669,
+      "annotated_images": 5856,
+      "annotation_coverage": 1.0,
       "classes": {
         "D50": 562,
         "D70": 2466,
@@ -118,11 +221,16 @@
         "D30": 273,
         "D80": 307,
         "D90": 9
+      },
+      "image_resolution_histogram": {
+        "640x640": 5856
       }
     },
     "japan_valid": {
       "images": 1342,
       "annotations": 3926,
+      "annotated_images": 1342,
+      "annotation_coverage": 1.0,
       "classes": {
         "D20": 915,
         "D40": 322,
@@ -134,16 +242,29 @@
         "D70": 585,
         "D30": 94,
         "D90": 2
+      },
+      "image_resolution_histogram": {
+        "640x640": 1342
       }
     },
     "japan_test": {
       "images": 465,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "540x540": 3,
+        "600x600": 453,
+        "1024x1024": 7,
+        "1080x1080": 2
+      }
     },
     "norway_train": {
       "images": 2242,
       "annotations": 10032,
+      "annotated_images": 2242,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 6771,
         "D20": 421,
@@ -154,11 +275,16 @@
         "D10": 1359,
         "D50": 20,
         "D70": 15
+      },
+      "image_resolution_histogram": {
+        "640x640": 2242
       }
     },
     "norway_valid": {
       "images": 561,
       "annotations": 2599,
+      "annotated_images": 561,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 1744,
         "D10": 368,
@@ -168,16 +294,28 @@
         "D50": 6,
         "D80": 21,
         "D70": 1
+      },
+      "image_resolution_histogram": {
+        "640x640": 561
       }
     },
     "norway_test": {
       "images": 2040,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "3643x2041": 759,
+        "3650x2044": 223,
+        "4040x2035": 1058
+      }
     },
     "united_states_train": {
       "images": 3843,
       "annotations": 9773,
+      "annotated_images": 3843,
+      "annotation_coverage": 1.0,
       "classes": {
         "D00": 5524,
         "D10": 2721,
@@ -189,11 +327,16 @@
         "D80": 82,
         "D50": 46,
         "D90": 4
+      },
+      "image_resolution_histogram": {
+        "640x640": 3843
       }
     },
     "united_states_valid": {
       "images": 961,
       "annotations": 2434,
+      "annotated_images": 961,
+      "annotation_coverage": 1.0,
       "classes": {
         "D10": 699,
         "D00": 1384,
@@ -205,12 +348,20 @@
         "D40": 30,
         "D90": 1,
         "D30": 1
+      },
+      "image_resolution_histogram": {
+        "640x640": 961
       }
     },
     "united_states_test": {
       "images": 1002,
       "annotations": 0,
-      "classes": {}
+      "annotated_images": 0,
+      "annotation_coverage": 0.0,
+      "classes": {},
+      "image_resolution_histogram": {
+        "640x640": 1002
+      }
     }
   }
 }

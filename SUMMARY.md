@@ -10,4 +10,4 @@
 - Image provenance: reused from RDD2022 with refined annotations
 
 Primary reference:
-- DOI: 10.17632/27c8pwsd6v.3
+- DOI: 10.17632/27c8pwsd6v.5

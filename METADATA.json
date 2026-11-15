@@ -502,7 +502,7 @@
     "n_images": 24020,
     "n_annotations": 55546,
     "n_images_with_annotations": 18995,
-    "average_annotations_per_image": 2.3124895920066613,
+    "average_annotations_per_image": 2.9242432219005003,
     "dataset_size": "3.56 GB",
     "dataset_size_bytes": 3827550894,
     "dataset_file_count": 43015,
@@ -527,7 +527,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "148.90 MB",
         "dataset_size_bytes": 156135322,
-        "dataset_file_count": 3162
+        "dataset_file_count": 3162,
+        "annotated": true
       },
       "china_valid": {
         "n_images": 396,
@@ -536,7 +537,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "37.17 MB",
         "dataset_size_bytes": 38976234,
-        "dataset_file_count": 792
+        "dataset_file_count": 792,
+        "annotated": true
       },
       "china_test": {
         "n_images": 500,
@@ -545,7 +547,8 @@
         "annotation_coverage": 0.0,
         "dataset_size": "37.15 MB",
         "dataset_size_bytes": 38953343,
-        "dataset_file_count": 500
+        "dataset_file_count": 500,
+        "annotated": false
       },
       "czech_train": {
         "n_images": 793,
@@ -554,7 +557,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "54.19 MB",
         "dataset_size_bytes": 56819169,
-        "dataset_file_count": 1586
+        "dataset_file_count": 1586,
+        "annotated": true
       },
       "czech_valid": {
         "n_images": 199,
@@ -563,7 +567,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "13.71 MB",
         "dataset_size_bytes": 14379847,
-        "dataset_file_count": 398
+        "dataset_file_count": 398,
+        "annotated": true
       },
       "czech_test": {
         "n_images": 709,
@@ -572,7 +577,8 @@
         "annotation_coverage": 0.0,
         "dataset_size": "48.91 MB",
         "dataset_size_bytes": 51289399,
-        "dataset_file_count": 709
+        "dataset_file_count": 709,
+        "annotated": false
       },
       "india_train": {
         "n_images": 976,
@@ -581,7 +587,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "38.72 MB",
         "dataset_size_bytes": 40596392,
-        "dataset_file_count": 1952
+        "dataset_file_count": 1952,
+        "annotated": true
       },
       "india_valid": {
         "n_images": 245,
@@ -590,7 +597,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "9.69 MB",
         "dataset_size_bytes": 10155608,
-        "dataset_file_count": 490
+        "dataset_file_count": 490,
+        "annotated": true
       },
       "india_test": {
         "n_images": 309,
@@ -599,7 +607,8 @@
         "annotation_coverage": 0.0,
         "dataset_size": "19.58 MB",
         "dataset_size_bytes": 20527868,
-        "dataset_file_count": 309
+        "dataset_file_count": 309,
+        "annotated": false
       },
       "japan_train": {
         "n_images": 5856,
@@ -608,7 +617,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "432.28 MB",
         "dataset_size_bytes": 453277597,
-        "dataset_file_count": 11712
+        "dataset_file_count": 11712,
+        "annotated": true
       },
       "japan_valid": {
         "n_images": 1342,
@@ -617,7 +627,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "98.47 MB",
         "dataset_size_bytes": 103251298,
-        "dataset_file_count": 2684
+        "dataset_file_count": 2684,
+        "annotated": true
       },
       "japan_test": {
         "n_images": 465,
@@ -626,7 +637,8 @@
         "annotation_coverage": 0.0,
         "dataset_size": "37.70 MB",
         "dataset_size_bytes": 39526933,
-        "dataset_file_count": 465
+        "dataset_file_count": 465,
+        "annotated": false
       },
       "norway_train": {
         "n_images": 2242,
@@ -635,7 +647,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "121.40 MB",
         "dataset_size_bytes": 127297191,
-        "dataset_file_count": 4484
+        "dataset_file_count": 4484,
+        "annotated": true
       },
       "norway_valid": {
         "n_images": 561,
@@ -644,7 +657,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "30.18 MB",
         "dataset_size_bytes": 31647941,
-        "dataset_file_count": 1122
+        "dataset_file_count": 1122,
+        "annotated": true
       },
       "norway_test": {
         "n_images": 2040,
@@ -653,7 +667,8 @@
         "annotation_coverage": 0.0,
         "dataset_size": "2.06 GB",
         "dataset_size_bytes": 2207384233,
-        "dataset_file_count": 2040
+        "dataset_file_count": 2040,
+        "annotated": false
       },
       "united_states_train": {
         "n_images": 3843,
@@ -662,7 +677,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "277.08 MB",
         "dataset_size_bytes": 290534886,
-        "dataset_file_count": 7686
+        "dataset_file_count": 7686,
+        "annotated": true
       },
       "united_states_valid": {
         "n_images": 961,
@@ -671,7 +687,8 @@
         "annotation_coverage": 1.0,
         "dataset_size": "68.95 MB",
         "dataset_size_bytes": 72304301,
-        "dataset_file_count": 1922
+        "dataset_file_count": 1922,
+        "annotated": true
       },
       "united_states_test": {
         "n_images": 1002,
@@ -680,14 +697,19 @@
         "annotation_coverage": 0.0,
         "dataset_size": "71.04 MB",
         "dataset_size_bytes": 74493332,
-        "dataset_file_count": 1002
+        "dataset_file_count": 1002,
+        "annotated": false
       }
     },
     "annotation_formats": [
       "voc",
       "coco",
       "yolo"
-    ]
+    ],
+    "n_images_in_annotated_splits": 18995,
+    "integrity": {
+      "boxes_clipped_to_image": 721
+    }
   },
   "geographic_coverage": {
     "countries": [
@@ -728,10 +750,10 @@
         "annotation_coverage": 0.8274
       }
     ],
-    "temporal_scope": "Published 2024"
+    "temporal_scope": "Mendeley Data version 5 issued 2024-11-20 (first release January 2024)"
   },
   "quality_assurance": {
-    "annotation_quality": "Country-wise train/validation annotations with held-out test images; source release provides aligned VOC, COCO, and YOLO annotation formats",
+    "annotation_quality": "Country-wise train/validation annotations with held-out test images; source release provides aligned VOC, COCO, and YOLO annotation formats. The images are RDD2022 images under new file names (verified by content for the China train and validation images); the 5,025 unannotated test images keep their RDD2022 names. Mendeley Data versions 3, 4 and 5 exist; the local copy is assumed to be version 5, the latest, and the dataset record lists Kaya and Codur as creators.",
     "inter_annotator_agreement": "Not reported",
     "review_status": "Published dataset record"
   },
@@ -743,19 +765,19 @@
     },
     {
       "name": "Muhammed Yasin \u00c7odur",
-      "affiliation": "Erzurum Teknik Universitesi",
+      "affiliation": "American University of the Middle East",
       "role": "Dataset Creator"
     }
   ],
   "license": "CC BY 4.0",
   "links": {
     "github": "https://github.com/large-road-damage-datalake/n-rdd2024-object-detection",
-    "download": "https://data.mendeley.com/datasets/27c8pwsd6v/3",
-    "doi": "https://doi.org/10.17632/27c8pwsd6v.3",
-    "homepage": "https://data.mendeley.com/datasets/27c8pwsd6v/3"
+    "download": "https://data.mendeley.com/datasets/27c8pwsd6v/5",
+    "doi": "https://doi.org/10.17632/27c8pwsd6v.5",
+    "homepage": "https://data.mendeley.com/datasets/27c8pwsd6v/5"
   },
   "citation": {
-    "bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {3},\n  doi = {10.17632/27c8pwsd6v.3},\n  url = {https://doi.org/10.17632/27c8pwsd6v.3}\n}"
+    "bibtex": "@dataset{kaya2024nrdd2024,\n  author = {KAYA, \u00d6mer and \u00c7odur, Muhammed Yasin},\n  title = {N-RDD2024: Road damage and defects},\n  year = {2024},\n  publisher = {Mendeley Data},\n  version = {5},\n  doi = {10.17632/27c8pwsd6v.5},\n  url = {https://doi.org/10.17632/27c8pwsd6v.5}\n}"
   },
   "tags": [
     "object-detection",
@@ -768,7 +790,7 @@
     "n-rdd2024"
   ],
   "source_publication": {
-    "dataset_doi": "10.17632/27c8pwsd6v.3",
+    "dataset_doi": "10.17632/27c8pwsd6v.5",
     "article_doi": "Not provided",
     "article_title": "Not provided",
     "journal": "Mendeley Data",
