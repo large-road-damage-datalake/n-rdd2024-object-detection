@@ -249,7 +249,7 @@
           "name": "D50",
           "description": "Pedestrian crossing blurs",
           "color": "#00897B",
-          "canonical_name": "context.road_marking",
+          "canonical_name": "context.road_marking.worn",
           "instances": 870
         },
         {
@@ -257,7 +257,7 @@
           "name": "D60",
           "description": "Lane line blurs",
           "color": "#43A047",
-          "canonical_name": "context.road_marking",
+          "canonical_name": "context.road_marking.worn",
           "instances": 4993
         },
         {
@@ -310,7 +310,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly parallel to the road centreline."
       },
       {
         "canonical_name": "crack.transverse",
@@ -332,7 +333,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Crack running roughly perpendicular to the road centreline."
       },
       {
         "canonical_name": "crack.alligator",
@@ -354,7 +356,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
         "canonical_name": "repair.general",
@@ -376,7 +379,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       },
       {
         "canonical_name": "pothole",
@@ -398,20 +402,27 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Bowl-shaped hole where pavement material has broken away."
       },
       {
-        "canonical_name": "context.road_marking",
-        "display_name": "Road Marking",
+        "canonical_name": "context.road_marking.worn",
+        "display_name": "Worn Road Marking",
+        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
         "damage_family": "context_non_damage",
-        "damage_subtype": "road_marking",
+        "damage_subtype": "worn_road_marking",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "stable",
+        "status": "provisional",
         "is_damage_target": false,
         "aliases": [
-          "Road Marking",
+          "worn road marking",
+          "faded road marking",
+          "Crosswalk Blur",
+          "White Line Blur",
+          "Pedestrian Crossing Blur",
+          "Lane Line Blur",
           "D50",
           "D60"
         ],
@@ -448,7 +459,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Manhole or utility access cover set in the road surface."
       },
       {
         "canonical_name": "patch.applied",
@@ -470,7 +482,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Patch laid on top of the existing surface, usually raised with visible edges."
       },
       {
         "canonical_name": "surface.rutting",
@@ -492,7 +505,8 @@
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_confidence": "high",
+        "description": "Longitudinal depression in the wheel paths from permanent deformation of the pavement layers."
       }
     ],
     "damage_types": [
