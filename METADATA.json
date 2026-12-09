@@ -4,7 +4,7 @@
     "id": "n-rdd2024-object-detection",
     "name": "N-RDD2024",
     "short_name": "nrdd2024-od",
-    "description": "Object detection packaging of N-RDD2024, a multi-country road damage and defect dataset derived from RDD2022 with 10 labeled categories and source annotations distributed in VOC, COCO, and YOLO formats.",
+    "description": "N-RDD2024 is a multi-country road damage and defect dataset derived from RDD2022, with 10 labeled categories and annotations in VOC, COCO, and YOLO formats.",
     "year": 2024
   },
   "project_context": {
