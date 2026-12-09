@@ -265,7 +265,7 @@
           "name": "D70",
           "description": "Manhole covers",
           "color": "#546E7A",
-          "canonical_name": "context.street_inventory",
+          "canonical_name": "context.manhole",
           "instances": 3712
         },
         {
@@ -309,7 +309,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -331,7 +331,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -353,7 +353,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -375,7 +375,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -397,7 +397,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -408,7 +408,7 @@
         "role": "context",
         "semantic_role": "non_road_context",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
           "Road Marking",
@@ -421,21 +421,25 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
-        "canonical_name": "context.street_inventory",
-        "display_name": "Manhole Cover",
+        "canonical_name": "context.manhole",
+        "display_name": "Manhole",
         "damage_family": "context_non_damage",
-        "damage_subtype": "street_inventory",
+        "damage_subtype": "manhole",
         "role": "context",
-        "semantic_role": "non_road_context",
+        "semantic_role": "road_feature",
         "training_role": "context",
         "status": "dataset_specific",
         "is_damage_target": false,
         "aliases": [
+          "manhole",
+          "Manhole",
+          "manhole cover",
           "Manhole Cover",
+          "manhole_cover",
           "D70"
         ],
         "source_labels": [
@@ -443,7 +447,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -465,7 +469,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       },
       {
@@ -487,7 +491,7 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook-based",
+        "mapping_type": "codebook",
         "mapping_confidence": "high"
       }
     ],
