@@ -20,7 +20,7 @@
     "task_classification": {
       "primary_task": "object_detection"
     },
-    "label_taxonomy_version": "road_damage_v2.1"
+    "label_taxonomy_version": "road_damage_v2.2"
   },
   "imaging_setup": {
     "camera": "Vehicle-mounted and motorcycle-mounted RGB cameras",
@@ -210,7 +210,10 @@
           "description": "Longitudinal cracks",
           "color": "#D84315",
           "canonical_name": "crack.longitudinal",
-          "instances": 22795
+          "instances": 22795,
+          "source_values": [
+            "D00"
+          ]
         },
         {
           "id": 2,
@@ -218,7 +221,10 @@
           "description": "Transverse cracks",
           "color": "#F4511E",
           "canonical_name": "crack.transverse",
-          "instances": 10107
+          "instances": 10107,
+          "source_values": [
+            "D10"
+          ]
         },
         {
           "id": 3,
@@ -226,15 +232,21 @@
           "description": "Alligator cracks",
           "color": "#3949AB",
           "canonical_name": "crack.alligator",
-          "instances": 7820
+          "instances": 7820,
+          "source_values": [
+            "D20"
+          ]
         },
         {
           "id": 4,
           "name": "D30",
           "description": "Repaired cracks",
           "color": "#8E24AA",
-          "canonical_name": "repair.general",
-          "instances": 417
+          "canonical_name": "crack.sealed",
+          "instances": 417,
+          "source_values": [
+            "D30"
+          ]
         },
         {
           "id": 5,
@@ -242,7 +254,10 @@
           "description": "Potholes",
           "color": "#5E35B1",
           "canonical_name": "pothole",
-          "instances": 3883
+          "instances": 3883,
+          "source_values": [
+            "D40"
+          ]
         },
         {
           "id": 6,
@@ -250,7 +265,10 @@
           "description": "Pedestrian crossing blurs",
           "color": "#00897B",
           "canonical_name": "context.road_marking.worn",
-          "instances": 870
+          "instances": 870,
+          "source_values": [
+            "D50"
+          ]
         },
         {
           "id": 7,
@@ -258,7 +276,10 @@
           "description": "Lane line blurs",
           "color": "#43A047",
           "canonical_name": "context.road_marking.worn",
-          "instances": 4993
+          "instances": 4993,
+          "source_values": [
+            "D60"
+          ]
         },
         {
           "id": 8,
@@ -266,15 +287,21 @@
           "description": "Manhole covers",
           "color": "#546E7A",
           "canonical_name": "context.manhole",
-          "instances": 3712
+          "instances": 3712,
+          "source_values": [
+            "D70"
+          ]
         },
         {
           "id": 9,
           "name": "D80",
           "description": "Patchy road sections",
           "color": "#FB8C00",
-          "canonical_name": "patch.applied",
-          "instances": 905
+          "canonical_name": "repair.general",
+          "instances": 905,
+          "source_values": [
+            "D80"
+          ]
         },
         {
           "id": 10,
@@ -282,13 +309,20 @@
           "description": "Rutting",
           "color": "#6D4C41",
           "canonical_name": "surface.rutting",
-          "instances": 44
+          "instances": 44,
+          "source_values": [
+            "D90"
+          ]
         }
-      ]
+      ],
+      "label_encoding": {
+        "kind": "label_name",
+        "note": "Each object is labelled by a class name in the source annotation files; source_values lists the exact names used."
+      }
     }
   ],
   "class_taxonomy": {
-    "version": "road_damage_v2.1",
+    "version": "road_damage_v2.2",
     "classes": [
       {
         "canonical_name": "crack.longitudinal",
@@ -360,17 +394,17 @@
         "description": "Interconnected cracks forming small polygonal pieces like alligator skin, usually from fatigue under repeated wheel loads."
       },
       {
-        "canonical_name": "repair.general",
-        "display_name": "Repair",
-        "damage_family": "patch_repair",
-        "damage_subtype": "generic",
+        "canonical_name": "crack.sealed",
+        "display_name": "Sealed Crack",
+        "damage_family": "crack_sealing",
+        "damage_subtype": "sealed",
         "role": "repair",
         "semantic_role": "repair",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "Repair",
+          "Sealed Crack",
           "D30"
         ],
         "source_labels": [
@@ -380,7 +414,10 @@
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
         "mapping_confidence": "high",
-        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
+        "description": "Crack that has been filled or sealed as a maintenance treatment. Treated as repair context rather than open damage. Used when the source does not give the crack type.",
+        "resolved_attributes": {
+          "treatment_state": "sealed"
+        }
       },
       {
         "canonical_name": "pothole",
@@ -408,21 +445,15 @@
       {
         "canonical_name": "context.road_marking.worn",
         "display_name": "Worn Road Marking",
-        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
         "damage_family": "context_non_damage",
         "damage_subtype": "worn_road_marking",
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "provisional",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "worn road marking",
-          "faded road marking",
-          "Crosswalk Blur",
-          "White Line Blur",
-          "Pedestrian Crossing Blur",
-          "Lane Line Blur",
+          "Worn Road Marking",
           "D50",
           "D60"
         ],
@@ -432,8 +463,10 @@
         ],
         "taxonomy_source": "codebook",
         "taxonomy_unresolved": false,
-        "mapping_type": "codebook",
-        "mapping_confidence": "high"
+        "mapping_type": "lossy",
+        "mapping_confidence": "high",
+        "description": "Road marking that is faded or worn away, such as crosswalk or lane-line blur.",
+        "mapping_note": "Merges distinct source labels into one class: D50, D60."
       },
       {
         "canonical_name": "context.manhole",
@@ -443,14 +476,10 @@
         "role": "context",
         "semantic_role": "road_feature",
         "training_role": "context",
-        "status": "dataset_specific",
+        "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "manhole",
           "Manhole",
-          "manhole cover",
-          "Manhole Cover",
-          "manhole_cover",
           "D70"
         ],
         "source_labels": [
@@ -463,17 +492,17 @@
         "description": "Manhole or utility access cover set in the road surface."
       },
       {
-        "canonical_name": "patch.applied",
-        "display_name": "Applied Patch",
+        "canonical_name": "repair.general",
+        "display_name": "Repair",
         "damage_family": "patch_repair",
-        "damage_subtype": "applied",
+        "damage_subtype": "generic",
         "role": "repair",
         "semantic_role": "repair",
         "training_role": "context",
         "status": "stable",
         "is_damage_target": false,
         "aliases": [
-          "Applied Patch",
+          "Repair",
           "D80"
         ],
         "source_labels": [
@@ -483,7 +512,7 @@
         "taxonomy_unresolved": false,
         "mapping_type": "codebook",
         "mapping_confidence": "high",
-        "description": "Patch laid on top of the existing surface, usually raised with visible edges."
+        "description": "Repaired pavement area, such as a patch or repaired crack, when the source does not give the repair type."
       },
       {
         "canonical_name": "surface.rutting",
@@ -493,7 +522,7 @@
         "role": "damage_target",
         "semantic_role": "damage",
         "training_role": "target",
-        "status": "dataset_specific",
+        "status": "provisional",
         "is_damage_target": true,
         "aliases": [
           "Rutting",
