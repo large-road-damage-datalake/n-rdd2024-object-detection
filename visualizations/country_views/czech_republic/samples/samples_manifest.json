@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c5_D00-D10-D40.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_002024_jpg.rf.12ef263fbbe8b06fcf40dd43024030bf.jpg",
+      "source": "Czech_002024_jpg.rf.12ef263fbbe8b06fcf40dd43024030bf.jpg",
       "classes": [
         "D00",
         "D10",
@@ -29,7 +29,7 @@
     },
     {
       "file": "sample_02_c4_D00-D10-D70.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001355_jpg.rf.160cb7922b684d54d357121052334050.jpg",
+      "source": "Czech_001355_jpg.rf.160cb7922b684d54d357121052334050.jpg",
       "classes": [
         "D00",
         "D10",
@@ -55,7 +55,7 @@
     },
     {
       "file": "sample_03_c3_D00-D60-D70.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_003462_jpg.rf.86084fca4a013b70c91cc8136939f2f0.jpg",
+      "source": "Czech_003462_jpg.rf.86084fca4a013b70c91cc8136939f2f0.jpg",
       "classes": [
         "D00",
         "D60",
@@ -80,7 +80,7 @@
     },
     {
       "file": "sample_04_c3_D00-D30-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_002852_jpg.rf.0924d33208af1416f603123169678796.jpg",
+      "source": "Czech_002852_jpg.rf.0924d33208af1416f603123169678796.jpg",
       "classes": [
         "D00",
         "D30",
@@ -105,7 +105,7 @@
     },
     {
       "file": "sample_05_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_003260_jpg.rf.ad1395552f7daa501c79151382187408.jpg",
+      "source": "Czech_003260_jpg.rf.ad1395552f7daa501c79151382187408.jpg",
       "classes": [
         "D00"
       ],
@@ -128,7 +128,7 @@
     },
     {
       "file": "sample_06_c3_D00-D40-D70.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001386_jpg.rf.181ee1abf11c7b3a6f53367190421777.jpg",
+      "source": "Czech_001386_jpg.rf.181ee1abf11c7b3a6f53367190421777.jpg",
       "classes": [
         "D00",
         "D40",
@@ -153,7 +153,7 @@
     },
     {
       "file": "sample_07_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_001779_jpg.rf.664f604045f109be57e7502394319892.jpg",
+      "source": "Czech_001779_jpg.rf.664f604045f109be57e7502394319892.jpg",
       "classes": [
         "D00",
         "D10"
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/valid\\Czech_002815_jpg.rf.4e51dd0babf71b32abb2009295244460.jpg",
+      "source": "Czech_002815_jpg.rf.4e51dd0babf71b32abb2009295244460.jpg",
       "classes": [
         "D00"
       ],
@@ -200,7 +200,7 @@
     },
     {
       "file": "sample_09_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_001853_jpg.rf.c89203422995a9728cfe183240888527.jpg",
+      "source": "Czech_001853_jpg.rf.c89203422995a9728cfe183240888527.jpg",
       "classes": [
         "D00"
       ],
@@ -223,7 +223,7 @@
     },
     {
       "file": "sample_10_c2_D00-D50.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Czech/images/train\\Czech_002014_jpg.rf.8941d14351cdbeef88fcf88850757479.jpg",
+      "source": "Czech_002014_jpg.rf.8941d14351cdbeef88fcf88850757479.jpg",
       "classes": [
         "D00",
         "D50"

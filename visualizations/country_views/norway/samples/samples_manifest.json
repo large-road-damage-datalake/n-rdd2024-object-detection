@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c6_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_006926_jpg.rf.64e692d7d82893b2768e22d3ac5d03a8.jpg",
+      "source": "Norway_006926_jpg.rf.64e692d7d82893b2768e22d3ac5d03a8.jpg",
       "classes": [
         "D00",
         "D10",
@@ -30,7 +30,7 @@
     },
     {
       "file": "sample_02_c4_D00-D10-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001286_jpg.rf.2f6b412eb13636147506464345097739.jpg",
+      "source": "Norway_001286_jpg.rf.2f6b412eb13636147506464345097739.jpg",
       "classes": [
         "D00",
         "D10",
@@ -56,7 +56,7 @@
     },
     {
       "file": "sample_03_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_004196_jpg.rf.6c83f0c272942f2d7975296254658815.jpg",
+      "source": "Norway_004196_jpg.rf.6c83f0c272942f2d7975296254658815.jpg",
       "classes": [
         "D00",
         "D10"
@@ -80,7 +80,7 @@
     },
     {
       "file": "sample_04_c1_D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_006820_jpg.rf.f834380f57fee91b3444970075055081.jpg",
+      "source": "Norway_006820_jpg.rf.f834380f57fee91b3444970075055081.jpg",
       "classes": [
         "D10"
       ],
@@ -103,7 +103,7 @@
     },
     {
       "file": "sample_05_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001169_jpg.rf.0b2619b479f92072a980484456758814.jpg",
+      "source": "Norway_001169_jpg.rf.0b2619b479f92072a980484456758814.jpg",
       "classes": [
         "D00",
         "D10"
@@ -127,7 +127,7 @@
     },
     {
       "file": "sample_06_c4_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001606_jpg.rf.bc70d5e609e51f44a652327340526752.jpg",
+      "source": "Norway_001606_jpg.rf.bc70d5e609e51f44a652327340526752.jpg",
       "classes": [
         "D00",
         "D10",
@@ -153,7 +153,7 @@
     },
     {
       "file": "sample_07_c2_D10-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001122_jpg.rf.61fd1fc85cde6deb3154331899179372.jpg",
+      "source": "Norway_001122_jpg.rf.61fd1fc85cde6deb3154331899179372.jpg",
       "classes": [
         "D10",
         "D60"
@@ -177,7 +177,7 @@
     },
     {
       "file": "sample_08_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001925_jpg.rf.68479c944258b74c9b61120182690059.jpg",
+      "source": "Norway_001925_jpg.rf.68479c944258b74c9b61120182690059.jpg",
       "classes": [
         "D00",
         "D10"
@@ -201,7 +201,7 @@
     },
     {
       "file": "sample_09_c2_D00-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_007328_jpg.rf.12384c67dc436fcf15d9864512499726.jpg",
+      "source": "Norway_007328_jpg.rf.12384c67dc436fcf15d9864512499726.jpg",
       "classes": [
         "D00",
         "D60"
@@ -225,7 +225,7 @@
     },
     {
       "file": "sample_10_c3_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_001903_jpg.rf.71eb9c59f58cf7fdebd5506377802076.jpg",
+      "source": "Norway_001903_jpg.rf.71eb9c59f58cf7fdebd5506377802076.jpg",
       "classes": [
         "D00",
         "D10",

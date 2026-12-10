@@ -2,7 +2,7 @@
   "samples": [
     {
       "file": "sample_01_c2_D00-D70.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/valid\\Japan_012352_jpg.rf.713aed0a382f49ce2cf4d93054b8e52d.jpg",
+      "source": "Japan_012352_jpg.rf.713aed0a382f49ce2cf4d93054b8e52d.jpg",
       "classes": [
         "D00",
         "D70"
@@ -26,7 +26,7 @@
     },
     {
       "file": "sample_02_c3_D00-D10-D30.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_006438_jpg.rf.2617937d7cb10f4a25bdc38385eab1bc.jpg",
+      "source": "Japan_006438_jpg.rf.2617937d7cb10f4a25bdc38385eab1bc.jpg",
       "classes": [
         "D00",
         "D10",
@@ -51,7 +51,7 @@
     },
     {
       "file": "sample_03_c2_D20-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/China_MotorBike/images/train\\China_MotorBike_001377_jpg.rf.97affe430774b5f742e6616e34ac94f5.jpg",
+      "source": "China_MotorBike_001377_jpg.rf.97affe430774b5f742e6616e34ac94f5.jpg",
       "classes": [
         "D20",
         "D60"
@@ -75,7 +75,7 @@
     },
     {
       "file": "sample_04_c1_D80.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/China_MotorBike/images/train\\China_MotorBike_000366_jpg.rf.b5adee9799909b6b4b4ab8e91a803b1b.jpg",
+      "source": "China_MotorBike_000366_jpg.rf.b5adee9799909b6b4b4ab8e91a803b1b.jpg",
       "classes": [
         "D80"
       ],
@@ -98,7 +98,7 @@
     },
     {
       "file": "sample_05_c1_D50.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/India/images/valid\\India_008866_jpg.rf.9b3f0cc43e6c42adf5553cf96a5c51ef.jpg",
+      "source": "India_008866_jpg.rf.9b3f0cc43e6c42adf5553cf96a5c51ef.jpg",
       "classes": [
         "D50"
       ],
@@ -121,7 +121,7 @@
     },
     {
       "file": "sample_06_c3_D00-D20-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Japan/images/train\\Japan_002964_jpg.rf.860504e5f669eb08e0b97b3ed90e9ce9.jpg",
+      "source": "Japan_002964_jpg.rf.860504e5f669eb08e0b97b3ed90e9ce9.jpg",
       "classes": [
         "D00",
         "D20",
@@ -146,7 +146,7 @@
     },
     {
       "file": "sample_07_c4_D00-D10-D60.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_000030_jpg.rf.8a7725a084e10468ca8e16c23884d2c3.jpg",
+      "source": "Norway_000030_jpg.rf.8a7725a084e10468ca8e16c23884d2c3.jpg",
       "classes": [
         "D00",
         "D10",
@@ -172,7 +172,7 @@
     },
     {
       "file": "sample_08_c6_D00-D10-D20.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/Norway/images/train\\Norway_006926_jpg.rf.64e692d7d82893b2768e22d3ac5d03a8.jpg",
+      "source": "Norway_006926_jpg.rf.64e692d7d82893b2768e22d3ac5d03a8.jpg",
       "classes": [
         "D00",
         "D10",
@@ -200,7 +200,7 @@
     },
     {
       "file": "sample_09_c1_D00.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/United_States/images/train\\United_States_004350_jpg.rf.39f56c183c8e61137842600a71490938.jpg",
+      "source": "United_States_004350_jpg.rf.39f56c183c8e61137842600a71490938.jpg",
       "classes": [
         "D00"
       ],
@@ -223,7 +223,7 @@
     },
     {
       "file": "sample_10_c2_D00-D10.jpg",
-      "source": "D:/PhD/Datasets/object_detection/N-RDD2024/China_MotorBike/images/train\\China_MotorBike_000724_jpg.rf.1eafc4ac4ebbdb0935e7d67cb4279651.jpg",
+      "source": "China_MotorBike_000724_jpg.rf.1eafc4ac4ebbdb0935e7d67cb4279651.jpg",
       "classes": [
         "D00",
         "D10"
