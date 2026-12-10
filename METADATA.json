@@ -758,6 +758,22 @@
       "boxes_clipped_to_image": 721
     }
   },
+  "image_overlap": {
+    "n_unique_images": 93,
+    "rule": "Copies, resized copies and crops of an image in another LRDDB package count once, in the package that holds the original.",
+    "audit_date": "2026-12-10",
+    "counted_elsewhere": [
+      {
+        "dataset": "rdd2022-object-detection",
+        "n_images": 23927,
+        "relation": "copies",
+        "detail": "All 5,025 test images are byte-identical to RDD2022 test images; 18,902 train and validation images are re-encoded copies of RDD2022 images."
+      }
+    ],
+    "duplicate_files": 0,
+    "reused_by": [],
+    "note": "The remaining 93 images are near-blank frames that could not be matched reliably; they are counted here."
+  },
   "geographic_coverage": {
     "countries": [
       {
